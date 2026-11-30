@@ -32,3 +32,7 @@ Median imputation may reduce natural variation and hide uncertainty. The artific
 ## Outputs
 - outputs/missingness_report.csv
 - outputs/imputed_gapminder.csv
+
+## Reflection: Preventing Imputation Leakage
+
+When building a predictive model, I would split the dataset into training and testing sets before performing imputation. I would calculate the median values using only the training data and apply those same values to the validation and test datasets. This prevents information from the test data from influencing the training process and gives a more reliable evaluation of model performance.
